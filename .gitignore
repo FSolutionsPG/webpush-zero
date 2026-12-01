@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+vapid.json
+vapid-keys.json
+.env
+coverage/
+*.tgz

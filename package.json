@@ -1,0 +1,25 @@
+{
+  "name": "webpush-zero",
+  "version": "0.1.0",
+  "description": "Zero-dependency Web Push sender for Node.js: RFC 8291 aes128gcm encryption and RFC 8292 VAPID.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["web-push", "webpush", "vapid", "rfc8291", "rfc8292", "push-notifications", "zero-dependency"],
+  "license": "MIT"
+}
