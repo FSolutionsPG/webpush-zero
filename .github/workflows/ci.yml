@@ -15,7 +15,7 @@ jobs:
     steps:
       # NOTE: pinned to version tags because commit SHAs could not be verified offline.
       # Dependabot (see dependabot.yml) will keep them current; pin to full SHAs before relying on this in production.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
